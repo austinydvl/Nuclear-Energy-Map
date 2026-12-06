@@ -3,6 +3,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    text-align:
 }
 
 body {
@@ -10,7 +11,7 @@ body {
     background-color: #24485A;
 }
 
-header {
+body header {
     height: 200;
     background-color: #142B3B;
     color: white;
