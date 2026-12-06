@@ -3,7 +3,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    text-align:
+    text-align: center;
 }
 
 body {
@@ -11,12 +11,11 @@ body {
     background-color: #24485A;
 }
 
-body header {
-    height: 200;
+header {
+    min-height: 150;
     background-color: #142B3B;
     color: white;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 30;
 }
