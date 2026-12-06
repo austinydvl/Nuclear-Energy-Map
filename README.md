@@ -1,1 +1,1 @@
-# Nuclear-Power-Map
+# Nuclear Energy Map
