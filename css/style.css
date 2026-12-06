@@ -12,7 +12,8 @@ body {
 }
 
 header {
-    min-height: 150;
+    padding-top: 50;
+    padding-botton: 50;
     background-color: #142B3B;
     color: white;
     display: flex;
