@@ -7,12 +7,12 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5f7f9;
+    background-color: #24485A;
 }
 
 header {
-    height: 65;
-    background-color: #172b3c;
+    height: 200;
+    background-color: #142B3B;
     color: white;
     display: flex;
     align-items: center;
