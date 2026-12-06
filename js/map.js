@@ -84,21 +84,61 @@ map.on('load', function () {
         filter: ['==', ['get', 'name'], '']
     });
 
-    // Make countries clickable
+    // Country click event
     map.on('click', 'country-fill', function (e) {
 
         const properties = e.features[0].properties;
 
         const name = properties.name;
-        const fossilShare = properties.fossil_share_electricity_pct;
-        const year = properties.fossil_share_electricity_year;
 
-        // Highlight the selected country
+        const fossilShare =
+            properties.fossil_share_electricity_pct;
+
+        const fossilYear =
+            properties.fossil_share_electricity_year;
+
+        const consumption =
+            properties.electricity_consumption_twh;
+
+        const consumptionYear =
+            properties.electricity_consumption_year;
+
+        const reactors =
+            properties.estimated_nuclear_reactors;
+
+        // Calculate low-carbon electricity percentage
+        const lowCarbonShare =
+            fossilShare !== null && fossilShare !== undefined
+                ? Math.round(100 - Number(fossilShare))
+                : null;
+
+        const lowCarbonDisplay =
+            lowCarbonShare !== null
+                ? lowCarbonShare + '%'
+                : 'No data available';
+
+        // Highlight selected country
         map.setFilter('country-highlight', [
             '==',
             ['get', 'name'],
             name
         ]);
+
+        // Format consumption
+        const consumptionDisplay =
+            consumption !== null && consumption !== undefined
+                ? Number(consumption).toLocaleString(
+                    'en-US',
+                    { maximumFractionDigits: 2 }
+                ) + ' TWh'
+                : 'No data available';
+
+        // Format reactor estimate
+        const reactorDisplay =
+            reactors !== null && reactors !== undefined
+                ? (Number(reactors) < 10 ? '~' : '') +
+                  Math.round(Number(reactors)).toLocaleString('en-US')
+                : 'No data available';
 
         // Update information panel
         const panel = document.getElementById('country-panel');
@@ -109,21 +149,40 @@ map.on('load', function () {
         }
 
         panel.innerHTML = `
+
             <h2>${name}</h2>
 
-            <h3>Electricity Statistics</h3>
-
             <p>
-                <strong>Fossil-fuel electricity:</strong>
-                ${fossilShare !== null && fossilShare !== undefined
-                    ? Number(fossilShare).toFixed(1) + '%'
-                    : 'No data available'}
+                <strong>Estimated nuclear reactors needed to replace fossil fuels:</strong><br>
+                ${reactorDisplay}
             </p>
 
             <p>
-                <strong>Data year:</strong>
-                ${year ?? 'Unavailable'}
+                <small>
+                    Based on an annual production of 8 Twh per reactor.
+                </small>
             </p>
+
+            <p>
+                <strong>Energy from low-carbon sources:</strong><br>
+                ${lowCarbonDisplay}
+            </p>
+
+            <!-- <p>
+                <strong>Data year:</strong><br>
+                ${fossilYear ?? 'Unavailable'}
+            </p> -->
+
+            <p>
+                <strong>Annual electricity consumption:</strong><br>
+                ${consumptionDisplay}
+            </p>
+
+            <p>
+                <strong>Consumption data year:</strong><br>
+                ${consumptionYear ?? 'Unavailable'}
+            </p>
+
         `;
     });
 

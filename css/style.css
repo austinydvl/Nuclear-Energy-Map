@@ -10,6 +10,32 @@ body {
     background-color: #24485A;
 }
 
+h1 {
+    padding: 30px;
+    background-color: #142B3B;
+    color: #dfc17d;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    font-size: 40px;
+    border: 3px solid #dfc17d;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 2%;
+}
+
+p {
+    font-size: 30px;
+    color: #dfc17d;
+    margin-top: 20px;
+}
+
+main p {
+    font-size: 20px;
+    color: #dfc17d;
+    margin-top: 20px;
+}
 header {
     padding: 50px;
     background-color: #142B3B;
@@ -94,6 +120,10 @@ main {
     font-size: 1.3rem;
     margin: 20px 0;
     line-height: 1.6;
+}
+
+#country-panel small {
+    font-size: 16px;
 }
 
 /* Smaller screens */
