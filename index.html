@@ -1,34 +1,45 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link href="css/style.css" rel="stylesheet" type="text/css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Nuclear Energy Map</title>
 
-    <link rel="stylesheet"
-        href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css">
+    <!-- MapLibre CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css">
+
+    <!-- Your CSS -->
+    <link href="css/style.css" rel="stylesheet">
 </head>
 
 <body>
 
     <header>
         <h1>Nuclear Energy Map</h1>
+
         <hr>
+
         <nav>
             <a href="index.html">World Map</a>
-            <text>|</text>
+            <span>|</span>
             <a href="new-york.html">Nuclear Energy in New York</a>
         </nav>
     </header>
 
     <main>
         <div id="map"></div>
+
+        <div id="country-panel">
+            <h2>Country Information</h2>
+            <p>Click a country to see its energy statistics.</p>
+        </div>
     </main>
 
+    <!-- MapLibre JavaScript -->
     <script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js"></script>
+
+    <!-- Your JavaScript -->
     <script src="js/map.js"></script>
 
 </body>
