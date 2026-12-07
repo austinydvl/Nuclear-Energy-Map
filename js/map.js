@@ -153,25 +153,20 @@ map.on('load', function () {
             <h2>${name}</h2>
 
             <p>
-                <strong>Estimated nuclear reactors needed to replace fossil fuels:</strong><br>
+                <strong>Estimated nuclear plants needed to replace fossil fuel energy:</strong>
                 ${reactorDisplay}
             </p>
 
             <p>
                 <small>
-                    Based on an annual production of 8 Twh per reactor.
+                    Based on an annual production of 8 Twh per plant.
                 </small>
             </p>
 
             <p>
-                <strong>Energy from low-carbon sources:</strong><br>
+                <strong>Energy from low-carbon sources:</strong>
                 ${lowCarbonDisplay}
             </p>
-
-            <!-- <p>
-                <strong>Data year:</strong><br>
-                ${fossilYear ?? 'Unavailable'}
-            </p> -->
 
             <p>
                 <strong>Annual electricity consumption:</strong><br>
@@ -179,7 +174,12 @@ map.on('load', function () {
             </p>
 
             <p>
-                <strong>Consumption data year:</strong><br>
+                <strong>Energy Source Data year:</strong>
+                ${fossilYear ?? 'Unavailable'}
+            </p> 
+
+            <p>
+                <strong>Consumption data year:</strong>
                 ${consumptionYear ?? 'Unavailable'}
             </p>
 

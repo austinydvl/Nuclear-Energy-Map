@@ -10,6 +10,15 @@ body {
     background-color: #24485A;
 }
 
+strong {
+    color: #dfc17d;
+    font-size: 40px;
+}
+
+b {
+    color: #dfc17d;
+}
+
 h1 {
     padding: 30px;
     background-color: #142B3B;
@@ -19,16 +28,22 @@ h1 {
     justify-content: space-between;
     flex-direction: column;
     font-size: 40px;
-    border: 3px solid #dfc17d;
     width: 80%;
     margin-left: 10%;
+    margin-right: 10%;
     margin-top: 2%;
 }
 
 p {
+    background-color: #142B3B;
     font-size: 30px;
-    color: #dfc17d;
-    margin-top: 20px;
+    color: #DCE5E5;
+    margin-top: 1%;
+    margin-left: 10%;
+    margin-right: 10%;
+    border: 3px solid #dfc17d;
+    padding: 2%;
+    text-align: left;
 }
 
 main p {
@@ -93,6 +108,7 @@ main {
     flex: 1;
     min-width: 0;
     height: 100%;
+    border: 2px solid #dfc17d;
 }
 
 /* Country information panel */
@@ -120,10 +136,20 @@ main {
     font-size: 1.3rem;
     margin: 20px 0;
     line-height: 1.6;
+    border: none;
+    color: #AFC1C8;
+    font-weight: bold;
+}
+
+#country-panel strong {
+    font-size: 1.3rem;
+    line-height: 1.6;
+    color: #DCE5E5;
+    font-weight: bolder;
 }
 
 #country-panel small {
-    font-size: 16px;
+    font-size: 15px;
 }
 
 /* Smaller screens */
