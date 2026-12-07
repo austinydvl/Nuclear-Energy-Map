@@ -153,13 +153,13 @@ map.on('load', function () {
             <h2>${name}</h2>
 
             <p>
-                <strong>Estimated nuclear plants needed to replace fossil fuel energy:</strong>
+                <strong>Estimated nuclear reactors needed to replace fossil fuel energy:</strong>
                 ${reactorDisplay}
             </p>
 
             <p>
                 <small>
-                    Based on an annual production of 8 Twh per plant.
+                    Based on an annual production of 8 TWh per reactor.
                 </small>
             </p>
 
